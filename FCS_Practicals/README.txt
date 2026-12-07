@@ -1,5 +1,5 @@
 FCS Practicals - Fundamentals of Computer Science (26CSE0107)
-Name: Tanvi | Roll No: 2610990006 | Chitkara University, Punjab
+Name: Shreya | Roll No: 2610990984 | Chitkara University, Punjab
 
 Structure:
   Practical_NN_<Topic>/
