@@ -5,6 +5,6 @@ Structure:
   Practical_NN_<Topic>/
       <source code file(s)>           (.c / .sh / Makefile)
       Practical_N_Details.txt         (aim, objectives, procedure, commands, result)
-  Practical_File_FCS_26CSE0107_Tanvi_2610990006.pdf   (complete practical file, all 13 practicals)
+  Practical_File_FCS_26CSE0107_Shreya_2610990984.pdf   (complete practical file, all 13 practicals)
 
 C programs (Practicals 1, 5, 6) were compiled and tested with gcc on Ubuntu 24.04.
